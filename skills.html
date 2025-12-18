@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khushi Dave | Portfolio</title>
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Khushi</span>
+            </div>
+
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-delay="100"><a href="index.html">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-delay="200"><a href="about.html">About</a></div>
+                <div class="link" data-aos="fade-up" data-aos-delay="300"><a href="skills.html">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-delay="400"><a href="projects.html">Projects</a></div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-delay="600">
+                    <a href="contact.html">Contact Me</a>
+                </div>
+            </div>
+
+            <i class="fa-solid fa-bars hamburg" onclick="openMenu()"></i>
+        </div>
+
+        <!-- MOBILE DROPDOWN MENU -->
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="closeMenu()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <!-- SKILLS SECTION -->
+<section id="skills" class="skills-section">
+    <h2 class="section-title" data-aos="fade-up">Skills</h2>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+        My technical level
+    </p>
+
+    <div class="skills-container">
+
+        <!-- Frontend -->
+        <div class="skills-box" data-aos="fade-right">
+            <h3><i class="fa-solid fa-code"></i> Frontend Developer</h3>
+
+            <div class="skill">
+                <span>HTML</span>
+                <div class="progress">
+                    <div class="progress-bar" style="width:90%">90%</div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>CSS</span>
+                <div class="progress">
+                    <div class="progress-bar" style="width:80%">80%</div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>JavaScript</span>
+                <div class="progress">
+                    <div class="progress-bar" style="width:70%">70%</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skills-box" data-aos="fade-left">
+            <h3><i class="fa-solid fa-server"></i> Backend Developer</h3>
+
+            <div class="skill">
+                <span>Java</span>
+                <div class="progress">
+                    <div class="progress-bar" style="width:85%">85%</div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>Spring Boot</span>
+                <div class="progress">
+                    <div class="progress-bar" style="width:70%">70%</div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>.NET / C#</span>
+                <div class="progress">
+                    <div class="progress-bar" style="width:85%">85%</div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>MySQL</span>
+                <div class="progress">
+                    <div class="progress-bar" style="width:70%">70%</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- AOS SCRIPT -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init({ offset: 0 });</script>
+
+    <!-- NAV MENU SCRIPT -->
+    <script>
+        function openMenu() {
+            document.querySelector(".dropdown").style.transform = "translateY(0)";
+        }
+
+        function closeMenu() {
+            document.querySelector(".dropdown").style.transform = "translateY(-500px)";
+        }
+    </script>
+
+</body>
+</html>

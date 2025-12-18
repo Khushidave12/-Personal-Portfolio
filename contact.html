@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khushi Dave | Portfolio</title>
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+</head>
+
+<body>
+
+     <!-- NAVBAR -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Khushi</span>
+            </div>
+
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-delay="100"><a href="index.html">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-delay="200"><a href="about.html">About</a></div>
+                <div class="link" data-aos="fade-up" data-aos-delay="300"><a href="skills.html">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-delay="400"><a href="projects.html">Projects</a></div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-delay="600">
+                    <a href="contact.html">Contact Me</a>
+                </div>
+            </div>
+
+            <i class="fa-solid fa-bars hamburg" onclick="openMenu()"></i>
+        </div>
+
+        <!-- MOBILE DROPDOWN MENU -->
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="closeMenu()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTACT SECTION -->
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact-section">
+    <h2 class="section-title">Contact Me</h2>
+    <p class="section-subtitle">
+        Feel free to reach out for opportunities, projects, or collaborations.
+    </p>
+
+    <div class="contact-container">
+
+        <!-- Email -->
+        <div class="contact-box">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Email</h3>
+            <p>Let’s connect via email</p>
+            <a href="mailto:khushidave35@gmail.com" class="contact-btn">
+                Send Email
+            </a>
+        </div>
+
+        <!-- LinkedIn -->
+        <div class="contact-box">
+            <i class="fa-brands fa-linkedin"></i>
+            <h3>LinkedIn</h3>
+            <p>Connect with me professionally</p>
+            <a href="https://www.linkedin.com/in/khushi-dave-197a9a252/"
+               target="_blank"
+               class="contact-btn">
+                View Profile
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+
+    
+
+     <!-- AOS SCRIPT -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init({ offset: 0 });</script>
+    <script>
+        AOS.init({ offset: 0 });
+
+        function openMenu() {
+            document.querySelector(".dropdown").style.transform = "translateY(0)";
+        }
+
+        function closeMenu() {
+            document.querySelector(".dropdown").style.transform = "translateY(-500px)";
+        }
+    </script>
+
+</body>
+</html>
